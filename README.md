@@ -1,7 +1,8 @@
 <img width=1190 src="https://github.com/user-attachments/assets/7cca5d17-79d5-454e-bfe7-0d7080114d82" />
 <p align="center">
-<img src="https://hits.sh/github.com/haidaware/hits.svg?label=home&color=719BDE&labelColor=D8E6DC"> <image src="https://files.catbox.moe/aeln15.gif"> 
-<img src="https://hits.sh/github.com/haidaware/hits.svg?label=lander&color=719BDE&labelColor=D8E6DC"> 
+
+  [![Hits](https://hits.sh/github.com/townIey.svg?style=flat-square&label=the&color=6E7C71&labelColor=B5BBAF)](https://hits.sh/github.com/townIey/)
+  src="https://hits.sh/github.com/haidaware/hits.svg?label=lander&color=719BDE&labelColor=D8E6DC"> 
   <p align=left">
 <img src="https://github.com/user-attachments/assets/dac485a9-1b03-46a3-9969-b520941a068f" alt="" width="140">
  <p align=left">

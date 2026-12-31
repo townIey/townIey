@@ -1,6 +1,8 @@
-<p align="centre">
+<div align="center">
  
 [![Hits](https://hits.sh/github.com/townIey.svg?style=flat-square&label=the&color=6E7C71&labelColor=D8DACB)](https://hits.sh/github.com/townIey/)[![Hits](https://hits.sh/github.com/townIey.svg?style=flat-square&label=deep&color=D8DACB&labelColor=A0AD9E)](https://hits.sh/github.com/townIey/ )  
+
+</div> 
  
   </p>
 
